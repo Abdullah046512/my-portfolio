@@ -66,7 +66,7 @@
           <p class="hero-lead" data-reveal>
             I am an early-career cybersecurity analyst who learns by building. My work
             focuses on detection, network fundamentals and Linux — including a machine
-            learning project that identifies AI-generated speech.
+            learning projects in audio security and log analysis.
           </p>
 
           <div class="hero-actions" data-reveal>
@@ -253,56 +253,101 @@
           <span class="section-index">03</span>
           <div>
             <p class="eyebrow">Projects</p>
-            <h2 class="section-title">Featured project</h2>
-            <p class="section-lead">One project, documented end to end — from raw audio to a working detector.</p>
+            <h2 class="section-title">Featured projects</h2>
+            <p class="section-lead">Practical security and Python projects, documented with clear outcomes.</p>
           </div>
         </div>
 
-        <a class="featured-project" href="case-study.html" data-reveal aria-label="Open the Deepfake Audio Detection case study">
-          <div class="featured-copy">
-            <div class="project-top">
-              <span class="case-label">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11l5 5v11H4z"></path><path d="M15 4v5h5"></path><path d="M8 13h8M8 17h5"></path></svg>
-                Case Study
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-              </span>
-              <span class="badge badge-done">Completed</span>
-            </div>
-            <h3>Deepfake Audio Detection</h3>
-            <p>
-              A machine learning system that separates authentic human speech from
-              AI-generated audio using Librosa feature extraction and a supervised
-              classifier — evaluated end to end.
-            </p>
+        <div class="projects-stack">
+          <a class="featured-project" href="case-study.html" data-reveal aria-label="Open the Deepfake Audio Detection case study">
+            <div class="featured-copy">
+              <div class="project-top">
+                <span class="case-label">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11l5 5v11H4z"></path><path d="M15 4v5h5"></path><path d="M8 13h8M8 17h5"></path></svg>
+                  Case Study
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </span>
+                <span class="badge badge-done">Completed</span>
+              </div>
+              <h3>Deepfake Audio Detection</h3>
+              <p>
+                A machine learning system that separates authentic human speech from
+                AI-generated audio using Librosa feature extraction and a supervised
+                classifier — evaluated end to end.
+              </p>
 
-            <ul class="tags" aria-label="Built with">
-              <li>Python</li>
-              <li>Librosa</li>
-              <li>scikit-learn</li>
-              <li>NumPy</li>
-            </ul>
-          </div>
+              <ul class="tags" aria-label="Built with">
+                <li>Python</li>
+                <li>Librosa</li>
+                <li>scikit-learn</li>
+                <li>NumPy</li>
+              </ul>
+            </div>
 
-          <div class="featured-visual" aria-hidden="true">
-            <div class="wave-card">
-              <div class="wave-card-top">
-                <span class="wave-status"><i></i>model output</span>
-                <span class="wave-tag">audio analysis</span>
-              </div>
-              <div class="waveform">
-                <span style="--h: 24%"></span><span style="--h: 58%"></span><span style="--h: 38%"></span><span style="--h: 82%"></span><span style="--h: 46%"></span><span style="--h: 68%"></span><span style="--h: 30%"></span><span style="--h: 90%"></span><span style="--h: 52%"></span><span style="--h: 74%"></span><span style="--h: 34%"></span><span style="--h: 62%"></span><span style="--h: 44%"></span><span style="--h: 86%"></span><span style="--h: 28%"></span><span style="--h: 66%"></span><span style="--h: 50%"></span><span style="--h: 78%"></span><span style="--h: 36%"></span><span style="--h: 56%"></span><span style="--h: 22%"></span><span style="--h: 70%"></span><span style="--h: 42%"></span><span style="--h: 60%"></span>
-              </div>
-              <div class="wave-verdict">
-                <span class="verdict-label">Verdict</span>
-                <span class="verdict-value">Authentic</span>
-              </div>
-              <div class="wave-legend">
-                <span><i class="lg-real"></i>Authentic</span>
-                <span><i class="lg-fake"></i>Synthetic</span>
+            <div class="featured-visual" aria-hidden="true">
+              <div class="wave-card">
+                <div class="wave-card-top">
+                  <span class="wave-status"><i></i>model output</span>
+                  <span class="wave-tag">audio analysis</span>
+                </div>
+                <div class="waveform">
+                  <span style="--h: 24%"></span><span style="--h: 58%"></span><span style="--h: 38%"></span><span style="--h: 82%"></span><span style="--h: 46%"></span><span style="--h: 68%"></span><span style="--h: 30%"></span><span style="--h: 90%"></span><span style="--h: 52%"></span><span style="--h: 74%"></span><span style="--h: 34%"></span><span style="--h: 62%"></span><span style="--h: 44%"></span><span style="--h: 86%"></span><span style="--h: 28%"></span><span style="--h: 66%"></span><span style="--h: 50%"></span><span style="--h: 78%"></span><span style="--h: 36%"></span><span style="--h: 56%"></span><span style="--h: 22%"></span><span style="--h: 70%"></span><span style="--h: 42%"></span><span style="--h: 60%"></span>
+                </div>
+                <div class="wave-verdict">
+                  <span class="verdict-label">Verdict</span>
+                  <span class="verdict-value">Authentic</span>
+                </div>
+                <div class="wave-legend">
+                  <span><i class="lg-real"></i>Authentic</span>
+                  <span><i class="lg-fake"></i>Synthetic</span>
+                </div>
               </div>
             </div>
-          </div>
-        </a>
+          </a>
+
+          <a class="featured-project" href="https://github.com/Abdullah046512/login-log-analyzer" target="_blank" rel="noopener noreferrer" data-reveal aria-label="Open the Login Log Analyzer project on GitHub">
+            <div class="featured-copy">
+              <div class="project-top">
+                <span class="case-label">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub Project
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </span>
+                <span class="badge badge-done">Completed</span>
+              </div>
+              <h3>Login Log Analyzer</h3>
+              <p>
+                A defensive security tool that parses SSH authentication logs, detects brute-force patterns,
+                flags successful logins after repeated failures, and generates TXT/CSV reports through a CLI and Tkinter GUI.
+              </p>
+
+              <ul class="tags" aria-label="Built with">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>Log Analysis</li>
+                <li>CSV Reporting</li>
+              </ul>
+            </div>
+
+            <div class="featured-visual" aria-hidden="true">
+              <div class="wave-card">
+                <div class="wave-card-top">
+                  <span class="wave-status"><i></i>security alerts</span>
+                  <span class="wave-tag">log analysis</span>
+                </div>
+                <div class="terminal-body" style="padding:18px; font-family:var(--mono); font-size:0.78rem; line-height:1.8; color:var(--text-dim);">
+                  <div><span style="color:var(--accent);">$</span> python3 analyzer.py sample_logs.txt</div>
+                  <div style="margin-top:10px; color:var(--text-mute);">Total logs: <span style="color:var(--text);">6</span></div>
+                  <div style="color:var(--text-mute);">Failed logins: <span style="color:#ff7b86;">5</span></div>
+                  <div style="color:var(--text-mute);">Successful logins: <span style="color:var(--accent);">1</span></div>
+                  <div style="color:var(--text-mute);">Suspicious IPs: <span style="color:#ffd166;">1</span></div>
+                  <div style="margin-top:10px; color:#ffd166;">[!] 192.0.2.10 flagged (brute force)</div>
+                  <div style="color:#ff7b86;">[!] success after repeated failures</div>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 

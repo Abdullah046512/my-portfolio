@@ -637,6 +637,7 @@ svg { display: block; }
 }
 
 /* ============ Featured project ============ */
+.projects-stack { display: grid; gap: 28px; }
 .featured-project {
   position: relative;
   display: grid;
